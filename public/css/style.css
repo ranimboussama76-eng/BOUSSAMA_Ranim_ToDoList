@@ -4,19 +4,23 @@
 
 /* ---------- Variables ---------- */
 :root {
-    --color-bg: #f3f5f9;
+    /* Thème rose pastel */
+    --color-bg: #fff4f7;
     --color-surface: #ffffff;
-    --color-text: #1f2937;
-    --color-muted: #6b7280;
-    --color-border: #e5e7eb;
-    --color-primary: #1e4e8c;
-    --color-primary-hover: #163d6e;
-    --color-success: #15803d;
-    --color-success-bg: #dcfce7;
-    --color-danger: #b91c1c;
-    --color-danger-bg: #fee2e2;
+    --color-text: #4a2c38;
+    --color-muted: #9a7a86;
+    --color-border: #f8dce5;
+    --color-primary: #f7b8cb;
+    --color-primary-hover: #f29fb8;
+    --color-on-primary: #6b2140;
+    --color-accent: #e07a9b;
+    --color-focus: rgba(224, 122, 155, .3);
+    --color-success: #3f8f6b;
+    --color-success-bg: #e3f6ec;
+    --color-danger: #c2416a;
+    --color-danger-bg: #fde4ec;
     --radius: 10px;
-    --shadow: 0 1px 3px rgba(0, 0, 0, .06), 0 4px 16px rgba(0, 0, 0, .05);
+    --shadow: 0 1px 3px rgba(224, 122, 155, .08), 0 6px 20px rgba(224, 122, 155, .10);
     --transition: 150ms ease;
 }
 
@@ -66,8 +70,8 @@ main.container {
 
 /* ---------- En-tête / pied de page ---------- */
 .site-header {
-    background: var(--color-primary);
-    color: #fff;
+    background: linear-gradient(135deg, #fbd3df, #f7b8cb);
+    color: var(--color-on-primary);
 }
 
 .header-inner {
@@ -96,7 +100,7 @@ main.container {
     height: 2rem;
     border-radius: 8px;
     background: #fff;
-    color: var(--color-primary);
+    color: var(--color-accent);
 }
 
 .tagline {
@@ -149,8 +153,8 @@ main.container {
 
 .task-form input[type="text"]:focus {
     outline: none;
-    border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(30, 78, 140, .2);
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px var(--color-focus);
 }
 
 .inline-form {
@@ -176,7 +180,7 @@ main.container {
 .btn:focus-visible,
 .check:focus-visible,
 .filter:focus-visible {
-    outline: 3px solid rgba(30, 78, 140, .4);
+    outline: 3px solid var(--color-focus);
     outline-offset: 2px;
 }
 
@@ -187,7 +191,7 @@ main.container {
 
 .btn-primary {
     background: var(--color-primary);
-    color: #fff;
+    color: var(--color-on-primary);
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -256,7 +260,7 @@ main.container {
 .filter.is-active {
     background: var(--color-primary);
     border-color: var(--color-primary);
-    color: #fff;
+    color: var(--color-on-primary);
 }
 
 .badge {
@@ -266,11 +270,11 @@ main.container {
     font-weight: 700;
     text-align: center;
     border-radius: 999px;
-    background: rgba(0, 0, 0, .08);
+    background: var(--color-border);
 }
 
 .filter.is-active .badge {
-    background: rgba(255, 255, 255, .25);
+    background: rgba(255, 255, 255, .55);
 }
 
 /* ---------- Liste des tâches ---------- */
@@ -314,8 +318,8 @@ main.container {
 }
 
 .check:hover {
-    border-color: var(--color-success);
-    color: var(--color-success);
+    border-color: var(--color-accent);
+    color: var(--color-accent);
 }
 
 .task-body {
@@ -348,8 +352,8 @@ main.container {
 }
 
 .task.is-done .check {
-    background: var(--color-success);
-    border-color: var(--color-success);
+    background: var(--color-accent);
+    border-color: var(--color-accent);
     color: #fff;
 }
 
@@ -424,8 +428,8 @@ main.container {
     margin: 0;
     font-size: 4rem;
     font-weight: 800;
-    color: var(--color-primary);
-    opacity: .25;
+    color: var(--color-accent);
+    opacity: .4;
 }
 
 /* ---------- Responsive ---------- */
