@@ -21,7 +21,6 @@
                 <span class="brand-logo" aria-hidden="true">✓</span>
                 <span>ToDo_List</span>
             </a>
-            <p class="tagline">Application MVC en PHP</p>
         </div>
     </header>
 
