@@ -41,7 +41,7 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p>ToDo_List — Développement Web Moderne (HTML5 / CSS3) · ISSAT Sousse · <?= date('Y') ?></p>
+            <p>Ranim Boussama - To Do List issatso 2026/2027</p>
         </div>
     </footer>
 
