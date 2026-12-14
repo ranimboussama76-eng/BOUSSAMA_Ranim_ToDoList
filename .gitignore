@@ -1,0 +1,9 @@
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Fichiers locaux
+*.log
+.env
